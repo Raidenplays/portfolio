@@ -143,7 +143,13 @@ body{
     box-shadow: 0 4px 10px;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 700px) {
+    .w-web {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
     .r-resume {
         grid-template-columns: 1fr;
     }
@@ -157,5 +163,9 @@ body{
         grid-row: auto;
         justify-self: center;
         max-width: 220px;
+    }
+
+    .w-web {
+        grid-template-columns: 1fr;
     }
 }
